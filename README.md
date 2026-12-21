@@ -37,7 +37,7 @@
 <p align="center">
   <a href="https://www.instagram.com/zyler.05"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-0-dark.svg"><img src="profile/cards/link-0-light.svg" alt="Instagram: @zyler.05" width="23%"></picture></a>
   <a href="https://github.com/NgThanhVinhVN"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" alt="GitHub: NgThanhVinhVN" width="23%"></picture></a>
-  <a href="https://linkedin.com/in/your_username"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="LinkedIn: in/your_username" width="23%"></picture></a>
+  <a href="https://linkedin.com/in/Zyler05"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" alt="LinkedIn: in/Zyler05" width="23%"></picture></a>
   <a href="mailto:layer4flood@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" alt="Email: layer4flood@gmail.com" width="23%"></picture></a>
 </p>
 
