@@ -1,0 +1,31 @@
+{
+  "username": "NgThanhVinhVN",
+  "name": "Thanh Vinh",
+  "role": "DevOps",
+  "location": "Ho Chi Minh City, VietNam",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": { "left": 0, "top": 0.28, "size": 0.7 },
+  "about": [
+    { "message": "feat: building automated GitHub profile README cards with GitHub Actions", "date": "today" },
+    { "message": "learn: practicing CI/CD workflows, Docker & Linux server admin", "date": "this week" },
+    { "message": "ship: deployed personal static site zyleritsme.cv on Cloudflare Workers & Pages", "date": "last month" },
+    { "message": "init: started IT studies & Linux/networking home labs", "date": "2025" }
+  ],
+  "stack": ["Linux", "Ubuntu", "Windows Server", "Docker", "Docker Compose", "Nginx", "Cloudflare", "Git", "GitHub Actions", "CI/CD", "Python", "JavaScript", "Bash", "VMware", "pfSense", "BIND9"],
+  "projects": [
+    { "name": "NgThanhVinhVN.github.io", "url": "https://github.com/NgThanhVinhVN/NgThanhVinhVN.github.io", "description": "Personal portfolio and web site hosted on GitHub Pages", "language": "JavaScript", "tags": ["web", "portfolio", "github-pages"] },
+    { "name": "Nginx-Lua", "url": "https://github.com/NgThanhVinhVN/Nginx-Lua", "description": "Nginx scripting experiments with Lua for custom request handling", "language": "Lua", "tags": ["nginx", "lua", "networking"] },
+    { "name": "personal-notebook", "url": "https://github.com/NgThanhVinhVN/personal-notebook", "description": "Personal technical notes and study references built as a lightweight web notebook", "language": "HTML", "tags": ["notes", "docs", "study"] },
+    { "name": "Anti-DDoS-Script", "url": "https://github.com/NgThanhVinhVN/Anti-DDoS-Script", "description": "Basic Python script for traffic monitoring and DDoS mitigation learning", "language": "Python", "tags": ["python", "security", "networking"] }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/zyler.05", "handle": "@zyler.05", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/NgThanhVinhVN", "handle": "NgThanhVinhVN", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://linkedin.com/in/your_username", "handle": "in/your_username", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:layer4flood@gmail.com", "handle": "layer4flood@gmail.com", "icon": "mail" }
+  ],
+  "colors": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "levels": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
+    "dark":  { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "levels": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  }
+}
